@@ -1,10 +1,8 @@
-[![Release to DockerHub](https://github.com/factorhouse/kpow/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/factorhouse/kpow/actions/workflows/release.yml)
-
-Dockerfile for [Kpow](https://factorhouse.io/products/kpow) - Enterprise-grade Kafka UI and Toolkit for [Apache Kafka®](https://kafka.apache.org/)
+[Kpow](https://factorhouse.io/products/kpow) - the Enterprise-grade Kafka UI and Toolkit for [Apache Kafka®](https://kafka.apache.org/)
 
 **Note**: This repository is for the [Enterprise Edition](https://factorhouse.io/products/kpow) of Kpow.
 
-- The Community Edition DockerHub repository can be found at [factorhouse/kpow-ce](https://hub.docker.com/r/factorhouse/kpow-ce)
+The Community Edition DockerHub repository can be found at [factorhouse/kpow-ce](https://hub.docker.com/r/factorhouse/kpow-ce)
 
 Visit the [Kpow product page](https://factorhouse.io/kpow) to compare editions or buy a license.
 
