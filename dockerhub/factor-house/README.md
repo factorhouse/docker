@@ -1,6 +1,6 @@
 # Factor Platform
 
-Dockerfile for [Factor Platform](https://factorhouse.io/platform) - A unified control plane for real-time data streaming that brings together [Apache Kafka®](https://kafka.apache.org/), [Apache Flink®](https://flink.apache.org/), and beyond.
+[Factor Platform](https://factorhouse.io/platform) - the unified control plane for real-time data streaming that brings together [Apache Kafka®](https://kafka.apache.org/), [Apache Flink®](https://flink.apache.org/), and [Apache Iceberg®](https://iceberg.apache.org/).
 
 ## Quick reference
 
