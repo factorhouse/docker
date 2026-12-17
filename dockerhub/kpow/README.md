@@ -1,4 +1,4 @@
-[Kpow](https://factorhouse.io/products/kpow) - the Enterprise-grade Kafka UI and Toolkit for [Apache Kafka®](https://kafka.apache.org/)
+[Kpow](https://factorhouse.io/products/kpow) - the enterprise-grade Kafka UI and toolkit for [Apache Kafka®](https://kafka.apache.org/)
 
 **Note**: This repository is for the [Enterprise Edition](https://factorhouse.io/products/kpow) of Kpow.
 
